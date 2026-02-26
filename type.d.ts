@@ -4,9 +4,9 @@ interface AuthState{
     userId: string|null,
 }
 
-type AuthContext={
+export type AuthContext={
     isSignedIn:boolean,
-    userNme:string|null,
+    userName:string|null,
     userId: string|null,
     refreshAuth: ()=> Promise<boolean>
     signIn: ()=> Promise<boolean>

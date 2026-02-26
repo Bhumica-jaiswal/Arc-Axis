@@ -9,6 +9,7 @@ import {
 
 import type { Route } from "./+types/root";
 import "./app.css";
+import type { AuthState } from "../type";
 import {
     getCurrentUser,
     signIn as puterSignIn,
